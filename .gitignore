@@ -1,0 +1,9 @@
+# Java build
+out/
+*.class
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.iml
